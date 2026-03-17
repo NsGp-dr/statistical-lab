@@ -1,0 +1,37 @@
+.bayesian-lab {
+  animation: fadeIn 0.3s ease-out;
+}
+
+.data-input {
+  width: 100%;
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border-secondary);
+  color: var(--text-primary);
+  padding: var(--spacing-sm);
+  border-radius: var(--radius-sm);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  resize: vertical;
+}
+
+.diagnostic-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--spacing-sm) 0;
+  border-bottom: 1px solid var(--border-secondary);
+}
+
+.diagnostic-item:last-child {
+  border-bottom: none;
+}
+
+.diagnostic-label {
+  font-size: 11px;
+  color: var(--text-secondary);
+}
+
+.diagnostic-value {
+  font-size: 13px;
+  font-weight: 600;
+}

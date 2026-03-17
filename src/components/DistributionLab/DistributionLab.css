@@ -1,0 +1,70 @@
+.distribution-lab {
+  animation: fadeIn 0.3s ease-out;
+}
+
+.lab-header {
+  margin-bottom: var(--spacing-xl);
+  border-bottom: 1px solid var(--border-primary);
+  padding-bottom: var(--spacing-lg);
+}
+
+.lab-header h2 {
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--accent-primary);
+  letter-spacing: -0.5px;
+  margin-bottom: var(--spacing-sm);
+}
+
+.lab-description {
+  font-size: 12px;
+  color: var(--text-tertiary);
+  letter-spacing: 0.3px;
+}
+
+.lab-grid {
+  display: grid;
+  grid-template-columns: 350px 1fr;
+  gap: var(--spacing-lg);
+}
+
+.lab-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+}
+
+.lab-main {
+  min-height: 600px;
+}
+
+.comparison-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+.comparison-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--spacing-md);
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border-secondary);
+  border-radius: var(--radius-sm);
+  font-size: 12px;
+}
+
+@media (max-width: 1024px) {
+  .lab-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .lab-sidebar {
+    order: 2;
+  }
+  
+  .lab-main {
+    order: 1;
+  }
+}
