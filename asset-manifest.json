@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/statistical-lab/static/css/main.a2f16ace.css",
+    "main.js": "/statistical-lab/static/js/main.db790e86.js",
+    "index.html": "/statistical-lab/index.html",
+    "main.a2f16ace.css.map": "/statistical-lab/static/css/main.a2f16ace.css.map",
+    "main.db790e86.js.map": "/statistical-lab/static/js/main.db790e86.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a2f16ace.css",
+    "static/js/main.db790e86.js"
+  ]
+}
